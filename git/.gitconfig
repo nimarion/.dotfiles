@@ -1,0 +1,19 @@
+[user]
+	name = Niklas Marion
+	email = niklas.marion@gmx.de
+	username = nimarion
+	signingkey = /home/nmarion/.ssh/id_ed25519.pub
+
+[init]
+	defaultBranch = main
+
+[pull]
+    rebase = true
+
+[web]
+    browser = firefox
+
+[gpg]
+	format = ssh
+[push]
+	autoSetupRemote = true
